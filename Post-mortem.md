@@ -1,28 +1,13 @@
-# Titel
-
-Författare och datum.
+Alexander och Filip 2021-11-15.
 
 ## Inledning
+Syftet med det här arbetet är att gör ett spel som följer temat på JamCraft7. Vi fick tips om att göra ett evolution spel och då bestämde vi att vi skulle göra ett sådant spel. Vi valde att göra vårt spel i Unity då det är en väldigt bra och enkelt spelmotor när man ska göra spel för webbläsaren.
 
-Här beskriver du kortfattat arbetets syfte/mål, arbetssätt, genomförande.
-
-## Bakgrund
-
-Redovisa arbetets olika delar. Så att läsaren förstår vad du gjort och hur.
-
-Använd gärna bilder för att illustrera.
-
-För att lägga till bilder i markdown. Bilderna kan du ladda upp med Git som vanligt, länka dem med url eller filnamnet.
-
-```
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
-```
-
-![NTI Gymnasiet Umeå Logo](https://raw.githubusercontent.com/jensnti/Webbprojekt/master/mallar/nti_logo_white_umea.svg)
+BAKCHSDSRUND HÄR
 
 ## Positiva erfarenheter
-
+Det gick bra att sätt upp projektet. 
+ 
 Här beskriver du vad som har gått bra i ditt projekt och analyserar varför. Hur ska du upprepa framgångarna.
 
 ## Negativa erfarenheter
