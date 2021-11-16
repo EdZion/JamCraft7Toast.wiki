@@ -13,9 +13,8 @@ I slutändan lade vi enbart till en 'Crateuppgradering' som automatiskt skapar l
 ## Positiva erfarenheter
 Det gick bra att sätt upp projektet och börja med att planera själva spelet. Eftersom det gick bra för oss att förbereda arbetet så ska vi forsätta att göra på det sättet.
 
-dålig
+## Negativa erfarenheter
+Vi kunde ha planerat våra olika roller i projektet bättre. Det slutade med att vi ibland jobbade på samma saker eller inte på något alls medan den andra höll på med något. Ett bättre planerat sammarbete hade nog gett märkbart bättre resultat. Vi borde också planerat vår tidsplan bättre. Vissa dagar blev väldigt lite gjort vilket ledde till att det blev väldigt mycket att göra på slutet.
 
 ## Sammanfattning
-
-Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
-Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
+Vi har skapat ett spel där man drar ihop brödbitar för att skapa nya brödbitar. Spelet var med i ett game-jam vid namn JamCraft7. Vi planerade själva spelet bra men vi kunde planerat projektuppdelningen och tidsplanen bättre. Dessa lärdomar får vi ta med oss till nästa projekt.
