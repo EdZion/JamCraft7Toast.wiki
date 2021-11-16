@@ -11,13 +11,9 @@ Vi skapade objekt för bröden som ändrade sprite och mängden släppta brödsm
 I slutändan lade vi enbart till en 'Crateuppgradering' som automatiskt skapar lådor på bordet var tionde sekund som innehåller ett bröd av rang 1. Sedan lade vi även till en uppgradering då lådorna skapas var femte sekund. Förutom dessa uppgraderingar kan man även köpa bröd med brödsmulor. Priset på bröden börjar med 25 och ökar med 25 för varje köp. Vi lade till 20 ranger av bröd och när man kombinerar två stycken bröd av rang 20 vinner man spelet och kommer till en slutskärm.
 
 ## Positiva erfarenheter
-Det gick bra att sätt upp projektet. 
- 
-Här beskriver du vad som har gått bra i ditt projekt och analyserar varför. Hur ska du upprepa framgångarna.
+Det gick bra att sätt upp projektet och börja med att planera själva spelet. Eftersom det gick bra för oss att förbereda arbetet så ska vi forsätta att göra på det sättet.
 
-## Negativa erfarenheter
-
-Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
+dålig
 
 ## Sammanfattning
 
